@@ -27,6 +27,7 @@ export default defineConfig({
   use: {
     ignoreHTTPSErrors: true,   // kendi imzali sertifikali cihaz (sadece lab)
     trace: 'on-first-retry',
+    baseURL: 'https://192.168.1.5',
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
